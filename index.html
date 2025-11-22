@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Yash Kaushik — Portfolio (Responsive, Flexbox, Grid & Animations)" />
+  <title>Yash Kaushik — Portfolio</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <!-- Header (Flexbox) -->
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="logo" >YASH KAUSHIK</div>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="maincontent">
+    <!-- HERO (Flexbox) -->
+    <section class="hero container" aria-label="Introduction">
+      <div class="hero-text">
+        <p class="lead">Hi, I am a</p>
+        <h1 class="role">
+          <span class="role-animated">Full Stack Developer</span>
+        </h1>
+        <p class="sub">
+          Building modern web applications using HTML, CSS & JavaScript.
+        </p>
+      </div>
+
+      <div class="hero-image" aria-hidden="false">
+        <!-- local image path provided by you -->
+        <img src="images/profile.png" alt="Profile photo of Yash Kaushik">
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section container">
+      <div class="section-inner">
+        <h3 class="section-title">About Me</h3>
+        <p>
+          I am a web development student pursuing B.Tech (CSE). I enjoy building clean, accessible, and responsive interfaces.
+          I like problem solving, sports, and continual learning.
+        </p>
+      </div>
+    </section>
+
+    <!-- SKILLS (Grid) -->
+    <section id="skills" class="section container">
+      <div class="section-inner">
+        <h3 class="section-title">My Skills</h3>
+
+        <!-- CSS Grid for skills -->
+        <div class="skills-grid" role="list">
+          <article class="skill-card" role="listitem">
+            HTML <div class="level">Expert</div>
+          </article>
+
+          <article class="skill-card" role="listitem">
+            CSS <div class="level">Expert</div>
+          </article>
+
+          <article class="skill-card" role="listitem">
+            JavaScript <div class="level">Learning</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS (Grid) -->
+    <section id="projects" class="section container">
+      <div class="section-inner">
+        <h3 class="section-title">Projects</h3>
+
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="carousel">
+              <div class="carousel-row">
+                <img src="images/project1.1.jpg" alt="proj1-1">
+                <img src="images/project1.2.png" alt="proj1-2">
+              </div>
+            </div>
+            <div class="project-body">
+              <h4>Project 1</h4>
+              <p>One-page portfolio</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="carousel">
+              <div class="carousel-row">
+                <img src="images/project2.1.png" alt="proj2-1">
+                <img src="images/project2.2.png" alt="proj2-2">
+              </div>
+            </div>
+            <div class="project-body">
+              <h4>Project 2</h4>
+              <p>Website to improve sports facilities.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+        <!-- CONTACT SECTION -->
+    <section id="contact" class="section container">
+      <div class="section-inner">
+        <h3 class="section-title">Contact Me</h3>
+
+        <form action="files/feedback.html" method="get">
+          <table class="table2">
+            <tr>
+              <td><label for="name">Name:</label></td>
+              <td><input id="name" type="text" name="name"></td>
+            </tr>
+
+            <tr>
+              <td><label for="email">Email:</label></td>
+              <td><input id="email" type="email" name="email"></td>
+            </tr>
+
+            <tr>
+              <td><label for="feedback">Feedback:</label></td>
+              <td><textarea id="feedback" name="feedback"></textarea></td>
+            </tr>
+
+            <tr>
+              <td>Gender:</td>
+              <td>
+                <input id="male" type="radio" name="gender" value="male">
+                <label for="male">Male</label>
+                <br>
+                <input id="female" type="radio" name="gender" value="female">
+                <label for="female">Female</label>
+              </td>
+            </tr>
+
+            <tr>
+              <td colspan="2">
+                <button type="submit">
+                  <img src="/images/send.png" alt="Send" width="50">
+                </button>
+              </td>
+            </tr>
+          </table>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© <span id="year">2025</span> Yash Kaushik. All rights reserved.</p>
+      <ul class="social-list" aria-label="Social links">
+        <li><a href="https://linkedin.com/in/yash-irongod" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/yash-irongod" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://leetcode.com/yash-irongod" target="_blank" rel="noopener noreferrer">LeetCode</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <a class="back-to-top" href="#top" aria-label="Back to top">↑</a>
+</body>
+</html>

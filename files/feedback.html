@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feedback</title>
+
+  <style>
+    /* Reset */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body, html { height: 100%; }
+
+    /* Center the content */
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      background: #5057a2;
+      color: #fff;
+      font-family: "Poppins", Arial;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: clamp(1.4rem, 4vw, 2rem);
+      margin-bottom: 0.3rem;
+      font-weight: 700;
+    }
+
+    h2 {
+      font-size: clamp(1rem, 2.8vw, 1.3rem);
+      font-weight: 400;
+      opacity: 0.9;
+    }
+
+    hr {
+      width: 100%;
+      max-width: 300px;
+      height: 1px;
+      background: rgba(255,255,255,0.25);
+      border: none;
+      margin: 1rem auto;
+    }
+
+    /* Back image as link */
+    .back-img {
+      width: clamp(40px, 12vw, 65px);
+      cursor: pointer;
+      transition: transform .18s ease;
+    }
+    .back-img:hover {
+      transform: translateY(-3px);
+    }
+
+    .hint {
+      margin-top: 0.8rem;
+      font-size: 0.9rem;
+      opacity: 0.85;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Thanks for your valuable feedback!</h1>
+  <h2>I'll connect with you as soon as possible.</h2>
+
+  <hr>
+
+  <!-- Back image IS the link -->
+  <a href="../index.html" aria-label="Go back to home">
+    <img class="back-img" src="../images/back.png" alt="Go Back">
+  </a>
+
+</body>
+</html>
